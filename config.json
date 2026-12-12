@@ -1,0 +1,27 @@
+{
+  "banner": {
+    "on": true,
+    "style": "promo",
+    "ar": "عرض خاص",
+    "en": "Special offer",
+    "btnAr": "",
+    "btnEn": "",
+    "open": "pay",
+    "id": "bmxl1u3ta"
+  },
+  "challenge": {
+    "on": true,
+    "tries": 3
+  },
+  "update": {
+    "minVersion": 0,
+    "ar": "",
+    "en": ""
+  },
+  "maintenance": {
+    "on": false,
+    "ar": "",
+    "en": ""
+  },
+  "at": 1797118301135
+}
