@@ -4,10 +4,10 @@
     "style": "promo",
     "ar": "عرض خاص",
     "en": "Special offer",
-    "btnAr": "",
-    "btnEn": "",
+    "btnAr": "خصم ٥٠% لأول ٥ مشتركين",
+    "btnEn": "Discount 50% Off for first 5 subscriptio",
     "open": "pay",
-    "id": "bmxl1u3ta"
+    "id": "bmxlt2ve5"
   },
   "challenge": {
     "on": true,
@@ -23,5 +23,5 @@
     "ar": "",
     "en": ""
   },
-  "at": 1797118385201
+  "at": 1797164059757
 }
