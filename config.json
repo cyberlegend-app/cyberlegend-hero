@@ -6,8 +6,8 @@
     "en": "Special offer",
     "btnAr": "خصم ٥٠% لأول ٥ مشتركين",
     "btnEn": "Discount 50% Off for first 5 subscriptio",
-    "open": "track:pan",
-    "id": "bmxltdtcm"
+    "open": "board",
+    "id": "bmxltiy6o"
   },
   "challenge": {
     "on": true,
@@ -23,5 +23,5 @@
     "ar": "",
     "en": ""
   },
-  "at": 1797164570326
+  "at": 1797164809873
 }
