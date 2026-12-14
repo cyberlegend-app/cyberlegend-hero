@@ -2,12 +2,12 @@
   "banner": {
     "on": true,
     "style": "promo",
-    "ar": "عرض خاص",
-    "en": "Special offer",
-    "btnAr": "خصم ٥٠% لأول ٥ مشتركين",
-    "btnEn": "Discount 50% Off for first 5 subscriptio",
-    "open": "pay",
-    "id": "bmxmeh4wb"
+    "ar": "فكر معانا",
+    "en": "Need ideas",
+    "btnAr": "ارسل لنا مقترحات للتطوير",
+    "btnEn": "Send us your ideas for developing",
+    "open": "url:https://www.facebook.com/profile.php?id=61597127615508",
+    "id": "bmxmjohd3"
   },
   "challenge": {
     "on": true,
@@ -23,5 +23,5 @@
     "ar": "",
     "en": ""
   },
-  "at": 1797199997195
+  "at": 1797208738023
 }
