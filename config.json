@@ -19,9 +19,9 @@
     "en": ""
   },
   "maintenance": {
-    "on": true,
+    "on": false,
     "ar": "تيست",
     "en": "Test"
   },
-  "at": 1797290016949
+  "at": 1797291785331
 }
