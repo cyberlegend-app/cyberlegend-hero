@@ -2,12 +2,12 @@
   "banner": {
     "on": true,
     "style": "promo",
-    "ar": "فكر معانا",
+    "ar": "فكر معنا",
     "en": "Need ideas",
     "btnAr": "ارسل لنا مقترحات للتطوير",
     "btnEn": "Send us your ideas for developing",
     "open": "url:https://www.facebook.com/profile.php?id=61597127615508",
-    "id": "bmxmjohd3"
+    "id": "bmxnnjewh"
   },
   "challenge": {
     "on": true,
@@ -23,5 +23,5 @@
     "ar": "",
     "en": ""
   },
-  "at": 1797208738023
+  "at": 1797275686194
 }
