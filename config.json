@@ -14,14 +14,14 @@
     "tries": 3
   },
   "update": {
-    "minVersion": 0,
+    "minVersion": 5,
     "ar": "",
     "en": ""
   },
   "maintenance": {
-    "on": true,
+    "on": false,
     "ar": "",
     "en": ""
   },
-  "at": 1797275686194
+  "at": 1797287000473
 }
