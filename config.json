@@ -19,9 +19,12 @@
     "en": ""
   },
   "maintenance": {
-    "on": false,
-    "ar": "تيست",
-    "en": "Test"
+    "on": true,
+    "ar": "فى مشكله نعمل على اصلاحها",
+    "en": "There is a problem we are working on it"
   },
-  "at": 1797291785331
+  "content": {
+    "rev": 0
+  },
+  "at": 1797350620302
 }
