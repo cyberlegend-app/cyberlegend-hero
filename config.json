@@ -19,12 +19,12 @@
     "en": ""
   },
   "maintenance": {
-    "on": true,
+    "on": false,
     "ar": "فى مشكله نعمل على اصلاحها",
     "en": "There is a problem we are working on it"
   },
   "content": {
     "rev": 0
   },
-  "at": 1797350620302
+  "at": 1797350915482
 }
