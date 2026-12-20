@@ -11,10 +11,11 @@
   },
   "challenge": {
     "on": true,
-    "tries": 3
+    "tries": 3,
+    "all": false
   },
   "update": {
-    "minVersion": 5,
+    "minVersion": 7,
     "ar": "",
     "en": ""
   },
@@ -26,5 +27,5 @@
   "content": {
     "rev": 0
   },
-  "at": 1797350915482
+  "at": 1797757918281
 }
