@@ -10,7 +10,7 @@
     "id": "bmxnnjewh"
   },
   "challenge": {
-    "on": false,
+    "on": true,
     "tries": 3,
     "all": false
   },
@@ -27,5 +27,5 @@
   "content": {
     "rev": 0
   },
-  "at": 1797757990434
+  "at": 1797758064446
 }
