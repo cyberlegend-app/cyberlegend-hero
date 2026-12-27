@@ -15,7 +15,7 @@
     "all": false
   },
   "update": {
-    "minVersion": 11,
+    "minVersion": 13,
     "ar": "",
     "en": ""
   },
@@ -27,5 +27,8 @@
   "content": {
     "rev": 0
   },
-  "at": 1798334549019
+  "content2": {
+    "rev": 0
+  },
+  "at": 1798384258813
 }
