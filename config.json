@@ -1,18 +1,20 @@
 {
   "banner": {
     "on": true,
-    "style": "info",
-    "ar": "فكر معنا",
+    "style": "promo",
+    "ar": "فكر معانا",
     "en": "Need ideas",
     "btnAr": "ارسل لنا مقترحات للتطوير",
     "btnEn": "Send us your ideas for developing",
     "open": "url:https://www.linkedin.com/company/cyber-legand/",
-    "id": "bmy55yior"
+    "id": "bmy7upbtk"
   },
   "challenge": {
     "on": true,
     "tries": 3,
-    "all": false
+    "all": false,
+    "mix": "",
+    "from": ""
   },
   "update": {
     "minVersion": 13,
@@ -30,5 +32,5 @@
   "content2": {
     "rev": 0
   },
-  "at": 1798384258813
+  "at": 1798497042968
 }
