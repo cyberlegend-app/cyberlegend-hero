@@ -11,7 +11,7 @@
   },
   "challenge": {
     "on": true,
-    "tries": 4,
+    "tries": 3,
     "all": false,
     "mix": "pillars",
     "from": "w2027-01-03"
@@ -32,5 +32,5 @@
   "content2": {
     "rev": 0
   },
-  "at": 1798511111278
+  "at": 1798511369489
 }
