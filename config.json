@@ -10,8 +10,8 @@
     "id": "bmy7upbtk"
   },
   "challenge": {
-    "on": false,
-    "tries": 3,
+    "on": true,
+    "tries": 4,
     "all": false,
     "mix": "pillars",
     "from": "w2027-01-03"
@@ -32,5 +32,5 @@
   "content2": {
     "rev": 0
   },
-  "at": 1798510973874
+  "at": 1798511111278
 }
